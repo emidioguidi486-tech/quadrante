@@ -1,35 +1,21 @@
 {
  "ok": true,
- "attempted": "2026-12-19T10:05:59+01:00",
- "published": "2026-12-19T10:05:59+01:00",
- "asof": "2026-12-18",
+ "attempted": "2026-12-21T23:45:44+01:00",
+ "published": "2026-12-21T23:45:44+01:00",
+ "asof": "2026-12-21",
  "event": "schedule",
- "warnings": [
-  "FRED BAMLH0A0HYM2",
-  "FRED STLFSI4",
-  "FRED CPILFESL",
-  "FRED ICSA",
-  "FRED SAHMREALTIME",
-  "FRED UMCSENT"
- ],
+ "warnings": [],
  "anoms_missing": 1,
  "consecutive_failures": 0,
  "fetch": {
   "engine": "curl_cffi",
-  "seconds": 164.5,
-  "requests": 199,
-  "retries": 36,
-  "errors": 6,
+  "seconds": 69.9,
+  "requests": 169,
+  "retries": 0,
+  "errors": 0,
   "reused": null,
-  "errors_sample": [
-   "fred:BAMLH0A0HYM2:HTTP 403",
-   "fred:STLFSI4:HTTP 403",
-   "fred:CPILFESL:HTTP 403",
-   "fred:ICSA:HTTP 403",
-   "fred:SAHMREALTIME:HTTP 403",
-   "fred:UMCSENT:HTTP 403"
-  ]
+  "errors_sample": []
  },
  "base": "cache",
- "seconds": 166.9
+ "seconds": 73.2
 }
