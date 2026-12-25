@@ -1,15 +1,15 @@
 {
  "ok": true,
- "attempted": "2026-12-24T11:10:15+01:00",
- "published": "2026-12-24T11:10:15+01:00",
- "asof": "2026-12-23",
+ "attempted": "2026-12-25T11:19:34+01:00",
+ "published": "2026-12-25T11:19:34+01:00",
+ "asof": "2026-12-24",
  "event": "schedule",
  "warnings": [],
  "anoms_missing": 1,
  "consecutive_failures": 0,
  "fetch": {
   "engine": "curl_cffi",
-  "seconds": 54.9,
+  "seconds": 59.2,
   "requests": 169,
   "retries": 0,
   "errors": 0,
@@ -17,5 +17,5 @@
   "errors_sample": []
  },
  "base": "cache",
- "seconds": 58.6
+ "seconds": 64.0
 }
